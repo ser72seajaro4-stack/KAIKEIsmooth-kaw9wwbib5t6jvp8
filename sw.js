@@ -21,7 +21,6 @@ const ASSETS = [
   './js/icon-choices.js',
   './js/icon.js',
   './js/app.js',
-  './scheme-test.html',
   './js/scheme-test.js',
   './icons/choices/icon-02-192.png',
   './icons/choices/icon-02-512.png',
